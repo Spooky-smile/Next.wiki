@@ -1,4 +1,5 @@
 Welcome to the HelloNewWorld wiki!
 
-For 'Next',
+For 'Next'.
+
 You can decided what do you do next.
