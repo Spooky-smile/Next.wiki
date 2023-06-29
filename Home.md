@@ -1,4 +1,5 @@
 Welcome to the Next wiki!
+
 Next 是一款帮助人们决定自己下一步该做什么的软件。
 ## 使用说明
 ### 确定
